@@ -158,7 +158,7 @@ This project is licensed under the MIT License.
 
 ## 👨‍💻 Author
 
-**Albert Zaqaryan**
+**Vardan Eremyan**
 
-GitHub: [Albert Zaqaryan GitHub](https://github.com/AlbertZaqaryan?utm_source=chatgpt.com)
+GitHub: [Vardan Eremyan GitHub](https://github.com/vardaneremyan89-sudo)
 
